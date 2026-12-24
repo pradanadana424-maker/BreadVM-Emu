@@ -47,7 +47,7 @@ QEMU 7.2.22 - 3dfx is here!
 
 - [For Android ARM (64-bit)](https://github.com/pradanadana424-maker/base/releases/download/base/base-3dfx-arm64-v8a.tar.gz)
 - [For Android ARM (32-bit)](https://github.com/pradanadana424-maker/base/releases/download/base/base-armeabi-v7a.tar.gz)
-
+- [Download full Bootstraps](https://archive.org/download/qemu-7-2-22-for-bread-vm-nbab0)
 ### 💽 3Dfx Wrappers
 Play classic games with 3Dfx support on Windows 95, 98, ME, 2000, and XP! Turnip & Zink will help improve performance if your device has a supported Adreno GPU. Note: It may be unstable and have low performance.
 
