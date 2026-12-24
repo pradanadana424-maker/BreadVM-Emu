@@ -40,7 +40,7 @@ Works fine on devices manufactured in 2021 or later and devices equipped with Sn
 
 ## ⬇️ Installation
 
-You can download Bread VM from the [releases](https://github.com/AnBui2004/BreadVM/releases) page.
+You can download Bread VM from the [releases](https://github.com/pradanadana424-maker/BreadVM-Emu/releases) page.
 
 ### ⚙️ Bootstraps
 QEMU 7.2.22 - 3dfx is here!
