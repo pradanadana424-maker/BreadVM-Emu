@@ -45,8 +45,8 @@ You can download Bread VM from the [releases](https://github.com/AnBui2004/Bread
 ### ⚙️ Bootstraps
 QEMU 7.2.22 - 3dfx is here!
 
-- [For Android ARM (64-bit)](https://go.anbui.ovh/pool/alpine/packages/3.19/qemu/7.2.22/202609/base-3dfx-arm64-v8a.tar.gz)
-- [For Android ARM (32-bit)](https://go.anbui.ovh/pool/alpine/packages/3.19/qemu/7.2.22/202609/base-armeabi-v7a.tar.gz)
+- [For Android ARM (64-bit)](https://github.com/pradanadana424-maker/base/releases/download/base/base-3dfx-arm64-v8a.tar.gz)
+- [For Android ARM (32-bit)](https://github.com/pradanadana424-maker/base/releases/download/base/base-armeabi-v7a.tar.gz)
 - [For Android x86 (64-bit)](https://go.anbui.ovh/pool/alpine/packages/3.19/qemu/7.2.22/202609/base-3dfx-x86_64.tar.gz)
 - [For Android x86 (32-bit)](https://go.anbui.ovh/pool/alpine/packages/3.19/qemu/7.2.22/202609/base-x86.tar.gz)
 
