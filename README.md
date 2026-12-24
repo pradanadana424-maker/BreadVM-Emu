@@ -51,7 +51,7 @@ QEMU 7.2.22 - 3dfx is here!
 ### 💽 3Dfx Wrappers
 Play classic games with 3Dfx support on Windows 95, 98, ME, 2000, and XP! Turnip & Zink will help improve performance if your device has a supported Adreno GPU. Note: It may be unstable and have low performance.
 
-[⬇️ Download here](https://github.com/AnBui2004/BreadVM/-/blob/master/3dfx/3dfx-wrappers-i686.iso)
+[⬇️ Download here](https://github.com/pradanadana424-maker/base/releases/download/3dfx/3dfx-wrappers-x86_64.iso)
 
 ### 😼 Advanced
 Advanced options are [here](ADVANCED.md).
